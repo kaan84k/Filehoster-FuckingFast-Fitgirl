@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" role="img" aria-labelledby="title desc">
+  <title id="title">Scan, select, then download</title>
+  <desc id="desc">Scan a supported page, choose files, then let Chrome download the queue one file at a time.</desc>
+  <path d="M0 0h960v138H0z" fill="#0b0c0a"/>
+  <path d="M15.5 15.5h284v107h-284zM338.5 15.5h284v107h-284zM661.5 15.5h283v107h-283z" fill="#121510" stroke="#465240"/>
+  <g fill="none" stroke="#d7ff36" stroke-width="2">
+    <path d="M35 58V42h16m11 0h16v16m0 11v16H62m-11 0H35V69m8-5h27m14 34h-9" />
+    <path d="M358 51h31v30h-31z M365 65l6 7 12-15"/>
+    <path d="M692 43v31m-10-10 10 10 10-10m-24 14v11h28V78"/>
+    <path d="M307 69h24m-7-7 7 7-7 7m305-7h24m-7-7 7 7-7 7"/>
+  </g>
+  <g font-family="monospace">
+    <g fill="#f1f3ea" font-size="24" font-weight="bold">
+      <text x="105" y="64">SCAN</text>
+      <text x="421" y="64">SELECT</text>
+      <text x="744" y="64">DOWNLOAD</text>
+    </g>
+    <g fill="#b5bdaf" font-size="16">
+      <text x="105" y="88">Find direct links</text>
+      <text x="421" y="88">Choose your files</text>
+      <text x="744" y="88">One file at a time</text>
+    </g>
+  </g>
+</svg>

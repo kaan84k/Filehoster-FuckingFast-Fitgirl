@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "QueuePilot \u2014 Sequential Download Manager",
+  "name": "Filehoster-FuckingFast-Fitgirl",
   "version": "3.9.0",
-  "description": "Minimalist Poppins-inspired interface for sequential file downloads and background queue monitoring.",
+  "description": "Queue direct F*ckingFast links from supported FitGirl pages and download one file at a time.",
   "permissions": [
     "tabs",
     "storage",

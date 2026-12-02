@@ -1,6 +1,6 @@
-# Contributing to QueuePilot
+# Contributing to Filehoster-FuckingFast-Fitgirl
 
-Thanks for helping improve QueuePilot.
+Thanks for helping improve Filehoster-FuckingFast-Fitgirl.
 
 ## Development checklist
 

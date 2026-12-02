@@ -3,44 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <title>QueuePilot — Download manager</title>
+  <meta name="color-scheme" content="dark">
+  <title>Downloads | Filehoster-FuckingFast-Fitgirl</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="dashboard">
   <div class="app-shell">
-    <aside class="sidebar" aria-label="Application navigation">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">↡</span><span class="brand-label">Queue<span>Pilot</span><small>SEQUENTIAL DOWNLOADER</small></span></div>
-      <div class="nav-head">WORKSPACE</div>
-      <div class="nav-item active"><span class="nav-icon">▤</span> Downloads <span class="nav-indicator"></span></div>
-      <div class="sidebar-spacer"></div>
-      <div class="sidebar-note"><span class="sidebar-note-icon">↗</span><strong>Work uninterrupted</strong><p>Your queue runs while you use other browser tabs. Keep Chrome open.</p></div>
-      <div class="sidebar-version">QueuePilot <span>v3.9.0</span></div>
+    <aside class="sidebar" aria-label="Extension information">
+      <div class="brand">
+        <img class="brand-mark" src="icons/mark.svg" alt="" width="38" height="38">
+        <span class="brand-label">Filehoster-<wbr>FuckingFast-<wbr>Fitgirl</span>
+      </div>
+      <div class="sidebar-version">v3.9.0</div>
     </aside>
     <main class="main-content">
-      <header class="topbar"><span class="crumb">Workspace <span class="crumb-slash">/</span> <strong>Downloads</strong></span><span id="connection" class="connection"><i></i> Extension connected</span></header>
+      <header class="topbar">
+        <span class="topbar-label"><span aria-hidden="true">//</span> <span class="desktop-label">Download manager</span><span class="mobile-label">Filehoster-FuckingFast-Fitgirl</span></span>
+        <span class="connection"><i aria-hidden="true"></i> Extension connected</span>
+      </header>
       <div class="page-content">
-        <div class="heading-row"><div><div class="eyebrow">YOUR WORKSPACE</div><h1>Downloads</h1><p class="subtitle">Organize file-host links and download them one at a time.</p></div><button id="scan" class="btn btn-secondary"><span class="btn-icon">↻</span> Scan game page</button></div>
+        <section class="heading-row" aria-labelledby="queueTitle">
+          <div class="hero-copy">
+            <h1 id="queueTitle">Downloads</h1>
+            <p class="subtitle">Queue direct F*ckingFast links from a supported FitGirl page.</p>
+            <button id="scan" class="btn btn-primary"><span aria-hidden="true">[↻]</span> Scan game page <span class="btn-arrow" aria-hidden="true">↗</span></button>
+          </div>
+          <img class="hero-art" src="icons/transfer.svg" alt="" width="340" height="180">
+        </section>
         <div class="metrics" aria-label="Queue metrics">
-          <article class="metric"><div class="metric-label">Total queued <span class="metric-glyph">▤</span></div><div class="metric-value" id="statTotal">0</div><div class="metric-sub">Files in current batch</div></article>
-          <article class="metric"><div class="metric-label">Completed <span class="metric-glyph">✓</span></div><div class="metric-value" id="statDone">0</div><div class="metric-sub">Successfully downloaded</div></article>
-          <article class="metric"><div class="metric-label">Remaining <span class="metric-glyph">◷</span></div><div class="metric-value" id="statRemaining">0</div><div class="metric-sub">Waiting in queue</div></article>
-          <article class="metric"><div class="metric-label">Queue state <span class="metric-glyph">◉</span></div><div class="state-value"><span id="statePill" class="state-pill idle"><span class="state-dot"></span> Ready</span></div><div class="metric-sub" id="stateSub">Select files to begin</div></article>
+          <article class="metric"><div class="metric-label">Total queued <span aria-hidden="true">▤</span></div><div class="metric-value" id="statTotal">0</div></article>
+          <article class="metric"><div class="metric-label">Completed <span aria-hidden="true">✓</span></div><div class="metric-value" id="statDone">0</div></article>
+          <article class="metric"><div class="metric-label">Remaining <span aria-hidden="true">◷</span></div><div class="metric-value" id="statRemaining">0</div></article>
+          <article class="metric"><div class="metric-label">Queue state <span aria-hidden="true">◉</span></div><div class="state-value"><span id="statePill" class="state-pill idle"><span class="state-dot"></span> Ready</span></div><div class="metric-sub" id="stateSub">Select files to begin</div></article>
         </div>
         <section class="panel progress-panel" aria-label="Download progress">
           <div class="panel-top"><div><h2>Download progress</h2><p id="progressDescription">Load a selection to get started.</p></div><div class="progress-percent" id="progressPercent">0%</div></div>
           <div class="progress-track" role="progressbar" aria-label="Completed files" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressTrack"><div id="progressFill" class="progress-fill"></div></div>
-          <div class="status-banner" role="status" aria-live="polite"><span id="statusSymbol" class="status-symbol">i</span><span id="status">Ready. Scan a game page to detect download links.</span></div>
-          <div class="action-row"><button id="start" class="btn btn-primary"><span class="btn-icon">▶</span> <span id="startText">Start downloads</span></button><button id="stop" class="btn btn-secondary"><span class="btn-icon">Ⅱ</span> Pause queue</button><button id="skip" class="btn btn-ghost"><span class="btn-icon">⤷</span> Skip stuck file</button><div class="action-hint" id="actionHint">The next download starts when the previous one finishes.</div></div>
+          <div class="status-banner" role="status" aria-live="polite"><span id="statusSymbol" class="status-symbol" aria-hidden="true">i</span><span id="status">Ready. Scan a game page to detect download links.</span></div>
+          <div class="action-row"><button id="start" class="btn btn-primary"><span aria-hidden="true">▶</span> <span id="startText">Start downloads</span></button><button id="stop" class="btn btn-secondary"><svg width="10" height="12" viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><path d="M1 1h3v10H1zm5 0h3v10H6z"/></svg> Pause queue</button><button id="skip" class="btn btn-secondary"><span aria-hidden="true">⤷</span> Skip stuck file</button><div class="action-hint" id="actionHint">The next download starts when the previous one finishes.</div></div>
         </section>
         <section class="panel files-panel" aria-label="File selection and queue">
           <div class="files-header"><div><h2>Files <span id="fileCount" class="count-pill">0</span></h2><p id="fileDescription">Select the archive parts you want to queue.</p></div><div class="files-search"><label class="sr-only" for="filter">Search files</label><span aria-hidden="true">⌕</span><input id="filter" type="search" placeholder="Search filenames…" autocomplete="off"></div></div>
-          <div class="selection-toolbar"><div class="selection-left"><label class="check-control"><input type="checkbox" id="masterSelect"><span>Select all visible</span></label><span class="toolbar-divider"></span><span id="selectionCount">0 selected</span></div><div class="selection-right"><button id="none" class="text-btn">Clear selection</button><button id="load" class="text-btn emphasized">Load selection <span>→</span></button></div></div>
-          <div id="emptyState" class="empty-state"><div class="empty-icon">☷</div><h3>No links detected yet</h3><p>Open a supported game page, then use <strong>Scan game page</strong> to populate this list.</p></div>
+          <div class="selection-toolbar"><div class="selection-left"><label class="check-control"><input type="checkbox" id="masterSelect"><span>Select all visible</span></label><span id="selectionCount">0 selected</span></div><div class="selection-right"><button id="none" class="text-btn">Clear selection</button><button id="load" class="text-btn emphasized">Load selection <span>→</span></button></div></div>
+          <div id="emptyState" class="empty-state"><div class="empty-icon" aria-hidden="true">[−]</div><h3>No links detected yet</h3><p>Open a supported game page, then use <strong>Scan game page</strong> to populate this list.</p></div>
           <div id="fileList" class="file-list" aria-live="polite"></div>
           <div class="files-footer"><span id="footerCount">Showing 0 files</span><span id="queueNote">Only checked files will be downloaded.</span></div>
         </section>
-        <div class="footnote"><span class="footnote-icon">ⓘ</span><span>QueuePilot uses the file host's normal download process in an inactive tab. Ads, verification, host changes and Chrome restrictions may require manual intervention. It does not bypass verification.</span></div>
       </div>
     </main>
   </div>

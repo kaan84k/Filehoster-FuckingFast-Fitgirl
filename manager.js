@@ -9,7 +9,7 @@ let queue = null;
 let busy = false;
 const isValid = u => {try{const x=new URL(u);return x.protocol==='https:'&&x.hostname==='fuckingfast.co'&&/^\/(?:f\/)?[a-z0-9]+\/?$/i.test(x.pathname)}catch{return false}};
 const sameList = (a,b) => JSON.stringify(a)===JSON.stringify(b);
-const isQueueLive = () => Boolean(queue?.running || queue?.downloadId!==null);
+const isQueueLive = () => Boolean(queue && (queue.running || queue.downloadId != null));
 function friendlyState(s){
   if (!s?.items?.length) return ['Ready','idle','No active queue'];
   if (s.running && s.downloadId !== null) return ['Downloading','running','Transfer in progress'];
